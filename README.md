@@ -76,4 +76,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9A3C,100:3AA0FF&height=120&section=footer" width="100%"/>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gaogang1011/gaogang1011/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="tangerine snake" src="https://raw.githubusercontent.com/gaogang1011/gaogang1011/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
 </div>
